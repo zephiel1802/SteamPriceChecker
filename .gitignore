@@ -1,0 +1,18 @@
+# Local secrets — never commit
+.itad_key
+.env
+
+# Local price-tracker database
+price_history.db
+price_history.db-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
